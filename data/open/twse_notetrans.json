@@ -1,1 +1,1 @@
-{"key":"twse_notetrans","label":"上市注意累計次數異常","status":200,"fetchedAt":1797036443989,"payload":"[\n{\"Code\":\"911868\",\"Name\":\"同方友友-DR\",\"RecentlyMetAttentionSecuritiesCriteria\":\"115年12月1日至115年12月11日等九個營業日已有五次\"}]\n","encoding":"text","stale":false,"retryAfter":0,"message":"已更新"}
+{"key":"twse_notetrans","label":"上市注意累計次數異常","status":200,"fetchedAt":1797057717952,"payload":"[\n{\"Code\":\"911868\",\"Name\":\"同方友友-DR\",\"RecentlyMetAttentionSecuritiesCriteria\":\"115年12月1日至115年12月11日等九個營業日已有五次\"}]\n","encoding":"text","stale":false,"retryAfter":0,"message":"已更新"}
