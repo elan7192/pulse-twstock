@@ -1,1 +1,1 @@
-{"key":"twse_notetrans","label":"上市注意累計次數異常","status":200,"fetchedAt":1797969560291,"payload":"[\n{\"Code\":\"079646\",\"Name\":\"亞翔永豐64購02\",\"RecentlyMetAttentionSecuritiesCriteria\":\"115年12月18日至115年12月21日連續二次\"}]\n","encoding":"text","stale":false,"retryAfter":0,"message":"已更新"}
+{"key":"twse_notetrans","label":"上市注意累計次數異常","status":200,"fetchedAt":1798038597976,"payload":"[\n{\"Code\":\"056856\",\"Name\":\"聯詠統一62購01\",\"RecentlyMetAttentionSecuritiesCriteria\":\"115年12月21日至115年12月22日連續二次\"}]\n","encoding":"text","stale":false,"retryAfter":0,"message":"已更新"}
