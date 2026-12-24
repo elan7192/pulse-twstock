@@ -1,1 +1,1 @@
-{"key":"twse_notetrans","label":"上市注意累計次數異常","status":200,"fetchedAt":1798124685357,"payload":"[\n{\"Code\":\"063469\",\"Name\":\"聯茂統一64購06\",\"RecentlyMetAttentionSecuritiesCriteria\":\"115年12月22日至115年12月23日連續二次\"}]\n","encoding":"text","stale":false,"retryAfter":0,"message":"已更新"}
+{"key":"twse_notetrans","label":"上市注意累計次數異常","status":200,"fetchedAt":1798141108273,"payload":"[\n{\"Code\":\"063469\",\"Name\":\"聯茂統一64購06\",\"RecentlyMetAttentionSecuritiesCriteria\":\"115年12月22日至115年12月23日連續二次\"}]\n","encoding":"text","stale":false,"retryAfter":0,"message":"已更新"}
